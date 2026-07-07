@@ -1,0 +1,84 @@
+{
+  "Author": "Martin Valentino",
+  "CodePath": "bin/plugin.js",
+  "Description": "Control Logitech Litra Glow brightness and colour temperature",
+  "Icon": "imgs/plugin",
+  "Name": "Litra Control",
+  "Category": "Litra Control",
+  "CategoryIcon": "imgs/plugin",
+  "SDKVersion": 3,
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "Nodejs": {
+    "Version": "20",
+    "Debug": "disabled"
+  },
+  "Version": "1.0.0.0",
+  "UUID": "com.martinlabs.litra",
+  "Actions": [
+    {
+      "Icon": "imgs/brightness",
+      "Name": "Brightness",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "layout": "$A1",
+        "TriggerDescription": {
+          "Rotate": "Adjust brightness by 10%",
+          "Push": "—",
+          "Touch": "—"
+        }
+      },
+      "States": [
+        {
+          "Image": "imgs/brightness"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UUID": "com.martinlabs.litra.brightness"
+    },
+    {
+      "Icon": "imgs/toggle",
+      "Name": "Toggle",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/toggle"
+        }
+      ],
+      "UUID": "com.martinlabs.litra.toggle"
+    },
+    {
+      "Icon": "imgs/temperature",
+      "Name": "Temperature",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "layout": "$A1",
+        "TriggerDescription": {
+          "Rotate": "Adjust temperature by 200K",
+          "Push": "—",
+          "Touch": "—"
+        }
+      },
+      "States": [
+        {
+          "Image": "imgs/temperature"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UUID": "com.martinlabs.litra.temperature"
+    }
+  ]
+}

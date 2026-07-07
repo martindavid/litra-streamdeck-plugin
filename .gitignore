@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# macOS Finder metadata
+.DS_Store
+**/.DS_Store
+
+# Logs and local debug output
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript/Rollup build output
+dist/
+com.martinlabs.litra.sdPlugin/bin/
+
+# Packaged Stream Deck plugin artifacts
+*.streamDeckPlugin
+
+# Local editor and environment files
+.idea/
+.vscode/
+*.swp
+*.swo
+.env
+.env.*
